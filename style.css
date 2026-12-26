@@ -3,3 +3,6 @@
 @media(max-width:900px){nav{gap:10px}nav a{font-size:12px}.grid.four{grid-template-columns:repeat(2,1fr)}.legend-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:720px){.nav{min-height:66px}.menu{display:block}nav{display:none;position:absolute;top:66px;right:0;left:0;padding:16px 5%;background:#090b08f7;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}nav.open{display:flex}.hero{padding:35px 23px;min-height:360px}.grid{grid-template-columns:repeat(2,1fr)}.section-head h2{font-size:21px}.match{flex-wrap:wrap}.topline .wrap{font-size:10px}}
 @media(max-width:480px){.grid,.grid.four{grid-template-columns:1fr}.hero{border-radius:17px}.hero h1{font-size:36px}.legend-grid{grid-template-columns:repeat(2,1fr)}.legend{height:195px}.match .teams{gap:6px;font-size:13px}.brand{font-size:21px}}
+
+.group-title{margin:28px 0 12px}.state.live{color:#ff4d4d;font-weight:700}.pick{width:100%;text-align:right;color:inherit;cursor:pointer;margin-bottom:9px;font:inherit}.grid.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.section .table-wrap{overflow-x:auto}
+.brand .brand-mark{color:#080a08}table.hist{min-width:0;width:100%}table.hist th,table.hist td{white-space:normal;text-align:right}
